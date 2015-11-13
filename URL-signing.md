@@ -78,3 +78,15 @@ puts Base64.urlsafe_encode64(OpenSSL::HMAC.digest(OpenSSL::Digest.new('sha256'),
 % ruby sign.rb
 RYifAJRfbhsitJeOrDNxWURCCkPsVR4ihCPXNv-ePbA=
 ```
+
+## Python
+
+```python
+import hmac
+import hashlib
+import base64
+
+key = 'secret key'
+data = 'https://octodex.github.com/images/codercat.jpg'
+print base64.b64encode(hmac.new(key, msg=data, digestmod=hashlib.sha256).digest()) 
+```
