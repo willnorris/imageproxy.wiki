@@ -67,7 +67,7 @@ RYifAJRfbhsitJeOrDNxWURCCkPsVR4ihCPXNv-ePbA
 
 ```ruby
 require 'openssl'
-require 'Base64'
+require 'base64'
 
 key = "test"
 data = "https://www.google.fr/images/srpr/logo11w.png"
