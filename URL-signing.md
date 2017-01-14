@@ -101,3 +101,12 @@ let key = 'secret key';
 let data = 'https://octodex.github.com/images/codercat.jpg';
 console.log(URLSafeBase64.encode(crypto.createHmac('sha256', key).update(data).digest()));
 ```
+
+### PHP
+
+````php
+<?php
+$key = 'test';
+$data = "https://www.google.fr/images/srpr/logo11w.png";
+echo strtr(base64_encode(hash_hmac('sha256', $data, $key, 1)), '/+' , '_-');
+````
